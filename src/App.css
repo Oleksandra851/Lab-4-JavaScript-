@@ -1,6 +1,4 @@
-
-/* Глобальний скидання налаштувань */
-* {
+* { 
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -13,9 +11,8 @@ body {
   background-color: #dbeee6;
 }
 
-/* Стилі для Todo App */
-.todo-container-wrapper {
-  max-width: 700px;
+.todo-container-wrapper { 
+  max-width: 700px; 
   margin: 20px auto;
   padding: 0 10px;
   box-shadow: 0 0 15px rgba(0,0,0,0.1);

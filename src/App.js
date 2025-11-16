@@ -10,7 +10,7 @@ import Home from './pages/Home';
 import News from './pages/News';
 import Login from './pages/Login';
 import Profile from './pages/Profile';
-import TodoAppPage from './pages/TodoAppPage'; // Планувальник Завдань
+import TodoAppPage from './pages/TodoAppPage'; 
 
 function App() {
   return (

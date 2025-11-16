@@ -1,4 +1,4 @@
-import React, { Component } from "react";
+import React, { Component } from "react"
 
 class InputTodo extends Component {
   state = {
@@ -25,7 +25,7 @@ class InputTodo extends Component {
         <input
           type="text"
           className="input-text"
-          placeholder="Нове завдання для аналітика..." // Оновлений текст
+          placeholder="Нове завдання для аналітика..." 
           value={this.state.title}
           name="title"
           onChange={this.onChange}
@@ -39,4 +39,4 @@ class InputTodo extends Component {
     );
   }
 }
-export default InputTodo;
+export default InputTodo
