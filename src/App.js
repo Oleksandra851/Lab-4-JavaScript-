@@ -1,5 +1,5 @@
 import React from 'react';
-import { Routes, Route } from 'react-router-dom';
+import { HashRouter, Routes, Route } from 'react-router-dom';
 
 // Компоненти
 import Navigation from './components/Navigation';
@@ -14,6 +14,7 @@ import TodoAppPage from './pages/TodoAppPage';
 
 function App() {
   return (
+    
     <div className="main-app">
       <Navigation />
       

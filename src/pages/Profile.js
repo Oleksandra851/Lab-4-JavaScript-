@@ -13,7 +13,7 @@ function Profile() {
   return (
     <div style={{ padding: '40px', maxWidth: '800px', margin: '0 auto' }}>
       <h1>🛡️ Аналітичний Щит. Конфіденційний Протокол Доступу (CAP)</h1>
-      <p style={{ marginTop: '20px', fontSize: '18px', color: '#dc3545' }}>
+      <p style={{ marginTop: '20px', fontSize: '20px', color: '#dc3545' }}>
         **Ідентифікація: Admin**. Доступ до рівня **C-4** надано.
       </p>
       <p style={{ marginTop: '15px' }}>
